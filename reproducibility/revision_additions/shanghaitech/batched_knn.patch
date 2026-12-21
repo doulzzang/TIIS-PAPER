@@ -1,0 +1,31 @@
+--- /home/claude/rz/validation_run/agentic_export.py	2026-12-20 17:18:08.000000000 +0900
++++ validation_run/agentic_export.py	2026-12-21 13:17:12.375575387 +0900
+@@ -135,20 +135,24 @@
+     ema = defaultdict(float)
+     output = {}
+     ordered = sorted(indices, key=lambda i: (video[i], start[i], actor[i]))
++    # Batched kNN (history-independent): same distances as per-window queries, computed at once.
++    idx_arr = np.asarray(indices)
++    kk = min(args.k, global_model.n_samples_fit_)
++    gd = {int(i): float(v) for i, v in zip(idx_arr, global_model.kneighbors(actor_z[idx_arr], n_neighbors=kk)[0].mean(1))}
++    kp = min(args.k, pair_model.n_samples_fit_)
++    pd_ = {int(i): float(v) for i, v in zip(idx_arr, pair_model.kneighbors(pair_z[idx_arr], n_neighbors=kp)[0].mean(1))}
+     for i in ordered:
+         akey = (video[i], actor[i])
+         pkey = pair_key(video[i], actor[i], pair[i])
+ 
+-        global_score = float(global_cal(
+-            query_knn(global_model, actor_z[i], args.k)))
++        global_score = float(global_cal(gd[int(i)]))
+         if len(ah[akey]) >= args.min_history:
+             actor_score = float(actor_cal(
+                 history_distance(actor_z[i], ah[akey])))
+         else:
+             actor_score = global_score
+ 
+-        pair_global_score = float(pair_global_cal(
+-            query_knn(pair_model, pair_z[i], args.k)))
++        pair_global_score = float(pair_global_cal(pd_[int(i)]))
+         if pkey is not None and len(ph[pkey]) >= args.min_history:
+             pair_score = float(pair_history_cal(
+                 history_distance(pair_z[i], ph[pkey])))
