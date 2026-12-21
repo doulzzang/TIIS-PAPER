@@ -1,0 +1,7 @@
+Seed,Controller,Test TP / FP,Recall,Ep. F1,FA/h,Available (s)
+41,Hysteresis,109 / 209,0.365,0.353,67.13,4.74
+41,Score-only FSM,85 / 142,0.284,0.323,45.61,5.99
+42,Hysteresis,77 / 80,0.258,0.338,25.70,5.29
+42,Score-only FSM,97 / 127,0.324,0.371,40.79,5.08
+43,Hysteresis,89 / 99,0.298,0.366,31.80,5.12
+43,Score-only FSM,93 / 153,0.311,0.341,49.14,4.90

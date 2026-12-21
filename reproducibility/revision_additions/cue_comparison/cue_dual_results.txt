@@ -1,0 +1,12 @@
+       method                 selection  cue_on  val_cue_eps  val_cov  test_recall  test_fah  cue_per_h  cue_prec  coverage  miss_with_cue  lead_mean  lead_pos
+      emahyst A: matched val cue budget   0.550          258    0.596        0.318   104.386    306.735     0.180     0.602             85      1.937     0.379
+      emahyst   B: matched val coverage   0.535          300    0.660        0.318   104.386    334.679     0.181     0.662            103      2.242     0.379
+         hyst A: matched val cue budget   0.660          263    0.617        0.211    61.347    276.543     0.225     0.522             93      1.444     0.587
+         hyst   B: matched val coverage   0.650          276    0.660        0.211    61.347    294.851     0.217     0.538             98      1.556     0.619
+state machine                         —     NaN          262    0.660        0.324    86.721    290.997     0.206     0.599             82      2.584     0.784
+emahyst interp coverage at cue/h=291.0: 0.585
+emahyst interp cue_prec at cue/h=291.0: 0.184
+emahyst interp lead at cue/h=291.0: 1.809
+hyst interp coverage at cue/h=291.0: 0.536
+hyst interp cue_prec at cue/h=291.0: 0.219
+hyst interp lead at cue/h=291.0: 1.537

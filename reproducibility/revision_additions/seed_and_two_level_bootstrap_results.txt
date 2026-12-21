@@ -1,0 +1,5 @@
+seed-level F1 diff: mean 0.0156 sd 0.0180, positive 9/10, t-CI [0.003, 0.028], Wilcoxon p=0.027
+two-level bootstrap f1: 95% CI [-0.0057, 0.0372]
+two-level bootstrap fah: 95% CI [-5.5254, 4.6764]
+two-level bootstrap recall: 95% CI [-0.0098, 0.0365]
+two-level bootstrap delay: 95% CI [-0.5520, 0.2477]

@@ -1,0 +1,13 @@
+SM       {'coverage': np.float64(0.599), 'cue_precision': np.float64(0.206), 'cue_per_h': np.float64(290.997), 'first_cue_delay_mean': np.float64(1.399), 'first_cue_delay_median': np.float64(0.0)}
+emahyst  {'coverage': np.float64(0.602), 'cue_precision': np.float64(0.18), 'cue_per_h': np.float64(306.735), 'first_cue_delay_mean': np.float64(0.019), 'first_cue_delay_median': np.float64(0.0)}
+   SM-emahyst coverage: -0.003 [-0.057, +0.050]
+   SM-emahyst cue_precision: +0.026 [+0.005, +0.046]
+   SM-emahyst cue_per_h: -15.738 [-30.578, -0.331]
+   SM-emahyst first_cue_delay_mean: +1.379 [+0.606, +2.018]
+   SM-emahyst first_cue_delay_median: +0.000 [+0.000, +1.000]
+hyst     {'coverage': np.float64(0.522), 'cue_precision': np.float64(0.225), 'cue_per_h': np.float64(276.543), 'first_cue_delay_mean': np.float64(2.199), 'first_cue_delay_median': np.float64(1.0)}
+   SM-hyst coverage: +0.077 [+0.050, +0.105]
+   SM-hyst cue_precision: -0.019 [-0.041, +0.003]
+   SM-hyst cue_per_h: +14.453 [-1.604, +30.919]
+   SM-hyst first_cue_delay_mean: -0.800 [-1.193, -0.399]
+   SM-hyst first_cue_delay_median: -1.000 [-1.000, +0.000]

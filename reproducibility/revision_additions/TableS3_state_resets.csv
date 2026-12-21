@@ -1,0 +1,5 @@
+Reset interval,TP,FP,Recall,Ep. F1,Available (s)
+No reset,97,270,0.324,0.291,5.70
+Every 20 windows,97,280,0.324,0.287,5.26
+Every 10 windows,93,284,0.311,0.275,5.25
+Every 5 windows,78,296,0.261,0.232,4.76

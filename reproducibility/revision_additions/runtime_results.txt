@@ -1,0 +1,10 @@
+CPU: x86_64
+test windows 15528 actor dim 177 pair dim 18 reference size 16830
+features: median 0.0511 ms/window  runs [0.0522 0.0511 0.0505]
+scoring: median 3.9069 ms/window  runs [3.9184 3.9024 3.9069]
+controller: median 0.0072 ms/window  runs [0.0068 0.0072 0.0072]
+knn_only: median 3.6550 ms/window  runs [3.7846 3.6044 3.655 ]
+total 3.9651 ms/window -> 252 windows/s
+alert windows 1690
+per-actor history KB 13.828125 per-pair KB 1.40625
+frozen references MB 12.519264221191406
